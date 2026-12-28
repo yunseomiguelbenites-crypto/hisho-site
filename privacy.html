@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <title>Política de Privacidad — Hisho</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-bar" aria-label="Navegación principal">
+      <a class="brand" href="index.html">Hisho<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="privacy.html" aria-current="page">Privacidad</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <article class="doc-card">
+      <h1>Política de Privacidad</h1>
+      <p class="doc-meta">
+        Aplicación: <strong>Hisho</strong> (<code>com.hisho.app</code>) &middot;
+        Última actualización: 27 de diciembre de 2026
+      </p>
+
+      <p>
+        En <strong>Hisho</strong> respetamos tu privacidad. Esta política explica de
+        forma clara qué datos se utilizan cuando decides iniciar sesión con tu cuenta
+        de Google y cómo se protegen.
+      </p>
+
+      <h2>1. Datos que recopilamos</h2>
+      <p>
+        El uso sin cuenta no envía datos personales a ningún servidor. Si decides
+        iniciar sesión mediante Google (autenticación gestionada por Supabase Auth),
+        solicitamos únicamente permisos básicos (<code>openid</code>, <code>email</code>
+        y <code>profile</code>):
+      </p>
+      <ul>
+        <li><strong>Identidad básica de Google:</strong> identificador único de usuario, correo electrónico, nombre visible y foto de perfil (si la cuenta dispone de una).</li>
+        <li><strong>Datos de lectura sincronizados:</strong> obras guardadas en tu biblioteca, favoritos, obras marcadas como completadas, capítulos leídos, página o posición actual, marcadores, historial de lectura y preferencias de la app (como tema y ajustes del lector).</li>
+      </ul>
+      <p>
+        Los archivos descargados para lectura sin conexión (imágenes y EPUBs) se
+        almacenan <strong>únicamente en tu dispositivo</strong> y no se suben a
+        nuestra base de datos.
+      </p>
+
+      <h2>2. Para qué usamos estos datos</h2>
+      <ul>
+        <li>Autenticar tu cuenta de forma segura sin necesidad de contraseñas propias de Hisho.</li>
+        <li>Guardar y sincronizar tu biblioteca y progreso de lectura entre tus dispositivos.</li>
+        <li>Mantener tus preferencias de apariencia y lectura al reinstalar o cambiar de teléfono.</li>
+      </ul>
+      <p>
+        <strong>No vendemos, alquilamos ni compartimos</strong> tus datos personales
+        con terceros con fines publicitarios ni de seguimiento.
+      </p>
+
+      <h2>3. Almacenamiento y seguridad</h2>
+      <p>
+        Los datos sincronizados se almacenan en <strong>Supabase (PostgreSQL)</strong>
+        protegidos mediante cifrado en tránsito (HTTPS) y políticas de seguridad a
+        nivel de fila (<em>Row Level Security</em>), de modo que cada cuenta solo
+        puede acceder y modificar sus propios registros.
+      </p>
+
+      <h2>4. Uso de Google API Services</h2>
+      <p>
+        El uso y la transferencia que haga Hisho de la información recibida de las
+        API de Google cumplirán con la
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener noreferrer">
+          Política de Datos del Usuario de los Servicios de las APIs de Google
+        </a>,
+        incluidos los requisitos de uso limitado.
+      </p>
+
+      <h2>5. Cierre de sesión y eliminación de datos</h2>
+      <ul>
+        <li>Puedes cerrar sesión en cualquier momento desde los ajustes de la aplicación.</li>
+        <li>Puedes exportar tu progreso localmente desde la sección de Datos y Almacenamiento.</li>
+        <li>Para solicitar la eliminación permanente de tu cuenta y todos tus datos sincronizados, escribe a <a href="mailto:yunseomiguelbenites@gmail.com">yunseomiguelbenites@gmail.com</a> desde el correo asociado a tu cuenta.</li>
+      </ul>
+
+      <h2>6. Cambios en esta política</h2>
+      <p>
+        Podemos actualizar esta política cuando añadamos nuevas funciones o cambien
+        los requisitos legales. Cualquier modificación se publicará en esta misma
+        página con la fecha de actualización correspondiente.
+      </p>
+
+      <h2>7. Contacto</h2>
+      <p>
+        Si tienes dudas sobre privacidad o el manejo de tus datos, escríbenos a
+        <a href="mailto:yunseomiguelbenites@gmail.com">yunseomiguelbenites@gmail.com</a>.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <p>
+      Hisho &middot; <a href="index.html">Volver al inicio</a>
+    </p>
+  </footer>
+</body>
+</html>
